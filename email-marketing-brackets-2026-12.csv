@@ -1,0 +1,49 @@
+platform,billing_model,tier_key,usd_per_month
+Brevo,send_volume,5000_sends,9
+Brevo,send_volume,10000_sends,17
+Brevo,send_volume,20000_sends,27
+Brevo,send_volume,40000_sends,39
+Brevo,send_volume,60000_sends,49
+Brevo,send_volume,100000_sends,69
+MailerLite Comfort,contact_tier,500,12
+MailerLite Comfort,contact_tier,1000,15
+MailerLite Comfort,contact_tier,2500,33
+MailerLite Comfort,contact_tier,5000,47
+MailerLite Comfort,contact_tier,10000,73
+MailerLite Comfort,contact_tier,25000,159
+Mailchimp Essentials,contact_tier,500,13
+Mailchimp Essentials,contact_tier,1000,26.5
+Mailchimp Essentials,contact_tier,2500,45
+Mailchimp Essentials,contact_tier,5000,75
+Mailchimp Essentials,contact_tier,10000,110
+Mailchimp Essentials,contact_tier,25000,270
+Mailchimp Standard,contact_tier,500,20
+Mailchimp Standard,contact_tier,1000,45
+Mailchimp Standard,contact_tier,2500,60
+Mailchimp Standard,contact_tier,5000,100
+Mailchimp Standard,contact_tier,10000,135
+Mailchimp Standard,contact_tier,25000,310
+ActiveCampaign Starter,contact_tier,500,15
+ActiveCampaign Starter,contact_tier,1000,15
+ActiveCampaign Starter,contact_tier,2500,39
+ActiveCampaign Starter,contact_tier,5000,79
+ActiveCampaign Starter,contact_tier,10000,149
+ActiveCampaign Starter,contact_tier,25000,259
+Kit Creator,contact_tier,500,29
+Kit Creator,contact_tier,1000,33
+Kit Creator,contact_tier,2500,59
+Kit Creator,contact_tier,5000,79
+Kit Creator,contact_tier,10000,119
+Kit Creator,contact_tier,25000,199
+Beehiiv Scale,contact_tier,500,43
+Beehiiv Scale,contact_tier,1000,43
+Beehiiv Scale,contact_tier,2500,69
+Beehiiv Scale,contact_tier,5000,99
+Beehiiv Scale,contact_tier,10000,139
+Beehiiv Scale,contact_tier,25000,219
+Klaviyo Email,contact_tier,500,20
+Klaviyo Email,contact_tier,1000,30
+Klaviyo Email,contact_tier,2500,60
+Klaviyo Email,contact_tier,5000,100
+Klaviyo Email,contact_tier,10000,150
+Klaviyo Email,contact_tier,25000,400

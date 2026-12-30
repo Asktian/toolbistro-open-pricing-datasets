@@ -1,0 +1,13 @@
+sku_code,item,billing_basis,list_price_gbp
+TRIAL,Trial software licence,"Nominal, scope at Palantir's discretion",1.00
+DISC-1 to DISC-3,Discovery package (small / medium / large),"Per package, up to 3 months","50,000 / 125,000 / 250,000"
+PILOT-1 to PILOT-4,Pilot term licence (tiers 1 to 4),Per term,"50,000 / 100,000 / 250,000 / 500,000"
+PT-PLAT,Palantir Platform licence,Per year,"3,428,840"
+PT-CAP-S/M/L,Capability licence (small / medium / large),Per year,"1,863,500 / 3,727,000 / 5,590,500"
+PT-SUS-S/M/L,Sustain licence (small / medium / large),Per year,"1,304,450 / 2,608,900 / 3,913,350"
+IMPL-REP,Implementation and engineering services,Per person per quarter,"175,000"
+CSS-1 to CSS-3,Use case maintenance (small / medium / large),Per quarter,"22,362 / 44,724 / 67,086"
+CSS-8,Solution design consultancy,Per two-week sprint,"40,000"
+CSS-9,Customer success manager,Per quarter,"60,000"
+PF-CORE-YEAR,Core-based platform licence,"Per server core per year, 6-month minimum","66,000"
+PF-SM,Support for core-based licences,Per server core per year,"21,500"

@@ -1,0 +1,129 @@
+{
+  "dataset": "ToolBistro Open GEO & AI Visibility Tools Cost per 1,000 Answers Dataset (2026)",
+  "updated": "2026-12-02",
+  "source_url": "https://www.toolbistro.com/tools/geo-cost-per-1000-answers-calculator",
+  "full_hands_on_study": "https://www.toolbistro.com/radar/generative-engine-optimization-tools-pricing",
+  "license": "CC-BY-4.0 / MIT",
+  "plans": [
+    {
+      "name": "Frontmost Starter",
+      "monthly": 19,
+      "annual": 15,
+      "maxPrompts": 999,
+      "maxAnswers": 1000,
+      "perplexity": true,
+      "claude": true,
+      "note": "1,000 credits (1-credit engines); MCP/API"
+    },
+    {
+      "name": "Otterly Lite",
+      "monthly": 29,
+      "annual": 29,
+      "maxPrompts": 15,
+      "maxAnswers": 1800,
+      "perplexity": true,
+      "claude": false,
+      "note": "15 prompts daily across 4 engines"
+    },
+    {
+      "name": "SE Visible Basic",
+      "monthly": 89,
+      "annual": 71,
+      "maxPrompts": 75,
+      "maxAnswers": 11250,
+      "perplexity": false,
+      "claude": false,
+      "note": "75 prompts, 5 web engines, API/MCP"
+    },
+    {
+      "name": "Peec AI Starter",
+      "monthly": 95,
+      "annual": 80,
+      "maxPrompts": 50,
+      "maxAnswers": 4500,
+      "perplexity": true,
+      "claude": false,
+      "note": "50 prompts across 3 core models"
+    },
+    {
+      "name": "Frontmost Growth",
+      "monthly": 99,
+      "annual": 79,
+      "maxPrompts": 999,
+      "maxAnswers": 6000,
+      "perplexity": true,
+      "claude": true,
+      "note": "6,000 credits; 6 projects; MCP/API"
+    },
+    {
+      "name": "Rankscale Pro",
+      "monthly": 99,
+      "annual": 84,
+      "maxPrompts": 999,
+      "maxAnswers": 4800,
+      "perplexity": true,
+      "claude": true,
+      "note": "1,200 credits (~4,800 answers)"
+    },
+    {
+      "name": "SE Visible Core",
+      "monthly": 189,
+      "annual": 151,
+      "maxPrompts": 200,
+      "maxAnswers": 30000,
+      "perplexity": false,
+      "claude": false,
+      "note": "200 prompts, 10 projects, unlimited geo"
+    },
+    {
+      "name": "Frontmost Pro",
+      "monthly": 249,
+      "annual": 199,
+      "maxPrompts": 999,
+      "maxAnswers": 15000,
+      "perplexity": true,
+      "claude": true,
+      "note": "15,000 credits; PDF client reports"
+    },
+    {
+      "name": "Scrunch Core",
+      "monthly": 250,
+      "annual": 250,
+      "maxPrompts": 125,
+      "maxAnswers": 5000,
+      "perplexity": true,
+      "claude": true,
+      "note": "125 prompts capped at 5,000 responses"
+    },
+    {
+      "name": "SE Visible Agency",
+      "monthly": 399,
+      "annual": 319,
+      "maxPrompts": 1000,
+      "maxAnswers": 180000,
+      "perplexity": false,
+      "claude": true,
+      "note": "1,000 prompts, 5 web + Claude, 30 projects"
+    },
+    {
+      "name": "Otterly Premium",
+      "monthly": 489,
+      "annual": 489,
+      "maxPrompts": 400,
+      "maxAnswers": 48000,
+      "perplexity": true,
+      "claude": true,
+      "note": "400 prompts daily across 4 engines + API"
+    },
+    {
+      "name": "Peec AI Advanced",
+      "monthly": 495,
+      "annual": 420,
+      "maxPrompts": 350,
+      "maxAnswers": 31500,
+      "perplexity": true,
+      "claude": true,
+      "note": "350 prompts across 3+ models"
+    }
+  ]
+}

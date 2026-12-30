@@ -1,0 +1,15 @@
+name,provider,input,cache,output,batch,note
+GPT-6 Luna (short),OpenAI,0.1,0.01,0.5,True,Budget
+Claude Haiku 5.5 (<100k),Anthropic,0.1,0.05,0.5,True,Budget
+DeepSeek-Flash (off-peak),DeepSeek,0.15,0.003,0.6,False,50% off-peak
+DeepSeek-Flash (peak),DeepSeek,0.3,0.006,1.2,False,1M ctx
+Gemini 3.8 Flash (Dec promo),Google,0.75,0.075,3.75,True,$1.50/$7.50 Jan 2027
+DeepSeek-Pro (off-peak),DeepSeek,0.66,0.022,1.98,False,50% off-peak
+GPT-6.1 Terra (short),OpenAI,1,0.05,5,True,Mid-light
+DeepSeek-Pro (peak),DeepSeek,1.32,0.044,3.96,False,Reasoning
+Gemini 4 Hydrogen,Google,1.5,0.075,7.5,True,1M ctx
+Claude Sonnet 5.5,Anthropic,2,0.1,10,True,Workhorse
+GPT-6.2 Sol (short),OpenAI,2,0.1,10,True,Workhorse
+Claude Opus 5.5 (standard),Anthropic,4,0.2,20,True,Agentic
+Gemini 4 Carbon (Dec 1 rate),Google,4,0.2,20,True,Doubled Dec 1
+Claude Fable 5.2 / GPT-6.2 Astra,Anthropic,8,0.2,40,True,Flagship

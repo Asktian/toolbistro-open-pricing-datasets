@@ -1,0 +1,101 @@
+{
+  "dataset": "gpu-cloud-llm-inference-pricing",
+  "version": "2026-12",
+  "updated_at": "2026-12-29",
+  "license": "CC-BY-4.0",
+  "source_url": "https://www.toolbistro.com/radar/cheapest-gpu-cloud-llm-inference",
+  "currency": "USD",
+  "notes": "Verified hourly GPU cloud rates across Lium (live API), Vast.ai (floor/median), RunPod (Community & Secure), and Lambda Cloud.",
+  "rows": [
+    {
+      "gpu": "B300 SXM6",
+      "vram_gb": 288,
+      "lium_usd_hr": "$4.00 (8x) / $8.00 (1x)",
+      "vastai_floor_median_usd_hr": "$9.38 / $10.63",
+      "runpod_community_usd_hr": "$6.94",
+      "runpod_secure_usd_hr": "$9.29",
+      "lambda_cloud_usd_hr": "Not listed"
+    },
+    {
+      "gpu": "B200",
+      "vram_gb": 180,
+      "lium_usd_hr": "$3.85-$6.20 (8x/1x)",
+      "vastai_floor_median_usd_hr": "$6.56 / $8.13",
+      "runpod_community_usd_hr": "$5.98",
+      "runpod_secure_usd_hr": "$8.99",
+      "lambda_cloud_usd_hr": "$7.99 (1x) / $7.69 (8x)"
+    },
+    {
+      "gpu": "H200",
+      "vram_gb": 141,
+      "lium_usd_hr": "$3.65 (8x) / $4.00 (1x)",
+      "vastai_floor_median_usd_hr": "$3.29 / $4.68",
+      "runpod_community_usd_hr": "$3.59",
+      "runpod_secure_usd_hr": "$5.29",
+      "lambda_cloud_usd_hr": "Not listed"
+    },
+    {
+      "gpu": "H100 SXM / HBM3",
+      "vram_gb": 80,
+      "lium_usd_hr": "$1.75-$2.00 (8x) / $2.20 (1x)",
+      "vastai_floor_median_usd_hr": "$1.73 / $3.33",
+      "runpod_community_usd_hr": "$2.69",
+      "runpod_secure_usd_hr": "$4.39",
+      "lambda_cloud_usd_hr": "$4.89 (1x) / $4.59 (8x)"
+    },
+    {
+      "gpu": "H100 PCIe",
+      "vram_gb": 80,
+      "lium_usd_hr": "$2.34 (1x)",
+      "vastai_floor_median_usd_hr": "$1.75 / $2.53",
+      "runpod_community_usd_hr": "$1.99",
+      "runpod_secure_usd_hr": "$2.89",
+      "lambda_cloud_usd_hr": "$3.79 (1x)"
+    },
+    {
+      "gpu": "RTX PRO 6000",
+      "vram_gb": 96,
+      "lium_usd_hr": "$1.38-$1.40 (8x) / $1.75 (1x)",
+      "vastai_floor_median_usd_hr": "$1.00 / $1.60",
+      "runpod_community_usd_hr": "$1.69",
+      "runpod_secure_usd_hr": "$2.69",
+      "lambda_cloud_usd_hr": "Not listed"
+    },
+    {
+      "gpu": "A100 80GB SXM / PCIe",
+      "vram_gb": 80,
+      "lium_usd_hr": "$0.80-$0.81 (PCIe) / $0.87 (SXM)",
+      "vastai_floor_median_usd_hr": "$0.35-$0.36 / $0.67-$0.89",
+      "runpod_community_usd_hr": "$1.19-$1.39",
+      "runpod_secure_usd_hr": "$2.09-$2.19",
+      "lambda_cloud_usd_hr": "$3.19 (8x only)"
+    },
+    {
+      "gpu": "L40S",
+      "vram_gb": 48,
+      "lium_usd_hr": "$0.38 (1x Spot) / $0.47 (Sec)",
+      "vastai_floor_median_usd_hr": "$0.44 / $0.73",
+      "runpod_community_usd_hr": "$0.79",
+      "runpod_secure_usd_hr": "$1.09",
+      "lambda_cloud_usd_hr": "Not offered"
+    },
+    {
+      "gpu": "RTX 5090",
+      "vram_gb": 32,
+      "lium_usd_hr": "$0.50-$0.52 (1x)",
+      "vastai_floor_median_usd_hr": "$0.37 / $0.64",
+      "runpod_community_usd_hr": "$0.69",
+      "runpod_secure_usd_hr": "$1.39",
+      "lambda_cloud_usd_hr": "Not offered"
+    },
+    {
+      "gpu": "RTX 4090",
+      "vram_gb": 24,
+      "lium_usd_hr": "$0.30-$0.35 (1x)",
+      "vastai_floor_median_usd_hr": "$0.07 / $0.47",
+      "runpod_community_usd_hr": "$0.34",
+      "runpod_secure_usd_hr": "$0.89",
+      "lambda_cloud_usd_hr": "Not offered"
+    }
+  ]
+}

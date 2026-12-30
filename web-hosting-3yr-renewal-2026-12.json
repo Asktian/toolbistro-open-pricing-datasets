@@ -1,0 +1,86 @@
+{
+  "dataset": "ToolBistro Open 3-Year Web Hosting Intro vs. Renewal Pricing Dataset (2026)",
+  "updated": "2026-12-02",
+  "source_url": "https://www.toolbistro.com/tools/web-hosting-renewal-calculator",
+  "license": "CC-BY-4.0 / MIT",
+  "hosts": [
+    {
+      "name": "RackNerd KVM VPS (unmanaged)",
+      "type": "vps",
+      "intro": 2.24,
+      "introMo": 12,
+      "renew": 2.24,
+      "maxSites": 15,
+      "bundlesMail": false,
+      "note": "Raw Linux VPS; you manage stack"
+    },
+    {
+      "name": "Hostinger Premium (12-mo intro)",
+      "type": "shared",
+      "intro": 3.99,
+      "introMo": 12,
+      "renew": 10.99,
+      "maxSites": 25,
+      "bundlesMail": true,
+      "note": "Bundles basic email; $2.99 needs 48-mo prepay"
+    },
+    {
+      "name": "Hostinger KVM 1 VPS",
+      "type": "vps",
+      "intro": 6.49,
+      "introMo": 24,
+      "renew": 11.99,
+      "maxSites": 15,
+      "bundlesMail": false,
+      "note": "1 vCPU, 4 GB RAM, 50 GB NVMe"
+    },
+    {
+      "name": "SiteGround StartUp / GrowBig",
+      "type": "shared",
+      "intro": 2.99,
+      "introMo": 12,
+      "renew": 17.99,
+      "multiIntro": 4.99,
+      "multiRenew": 29.99,
+      "maxSites": 1,
+      "bundlesMail": true,
+      "note": "Switches to GrowBig ($29.99 renew) for 2+ sites"
+    },
+    {
+      "name": "Cloudways DigitalOcean (1GB / 2GB)",
+      "type": "managed",
+      "intro": 11,
+      "introMo": 12,
+      "renew": 11,
+      "multiIntro": 28,
+      "multiRenew": 28,
+      "maxSites": 2,
+      "bundlesMail": false,
+      "note": "Flat monthly; 2GB ($28) sized for 3+ sites"
+    },
+    {
+      "name": "WP Engine Startup / Growth",
+      "type": "managed",
+      "intro": 20,
+      "introMo": 12,
+      "renew": 30,
+      "multiIntro": 77,
+      "multiRenew": 115,
+      "maxSites": 1,
+      "bundlesMail": false,
+      "note": "Startup = 1 site; Growth ($115) for 2-10 sites"
+    },
+    {
+      "name": "Kinsta Single / WP 2-10",
+      "type": "managed",
+      "intro": 30,
+      "introMo": 12,
+      "renew": 30,
+      "multiIntro": 59,
+      "multiRenew": 59,
+      "maxSites": 1,
+      "bundlesMail": false,
+      "note": "Annual equiv; $59 WP 2 (2 sites), $96 WP 5"
+    }
+  ]
+}

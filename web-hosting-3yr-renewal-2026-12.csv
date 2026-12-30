@@ -1,0 +1,8 @@
+name,type,intro,introMo,renew,maxSites,bundlesMail,note,multiIntro,multiRenew
+RackNerd KVM VPS (unmanaged),vps,2.24,12,2.24,15,False,Raw Linux VPS; you manage stack,,
+Hostinger Premium (12-mo intro),shared,3.99,12,10.99,25,True,Bundles basic email; $2.99 needs 48-mo prepay,,
+Hostinger KVM 1 VPS,vps,6.49,24,11.99,15,False,"1 vCPU, 4 GB RAM, 50 GB NVMe",,
+SiteGround StartUp / GrowBig,shared,2.99,12,17.99,1,True,Switches to GrowBig ($29.99 renew) for 2+ sites,4.99,29.99
+Cloudways DigitalOcean (1GB / 2GB),managed,11,12,11,2,False,Flat monthly; 2GB ($28) sized for 3+ sites,28,28
+WP Engine Startup / Growth,managed,20,12,30,1,False,Startup = 1 site; Growth ($115) for 2-10 sites,77,115
+Kinsta Single / WP 2-10,managed,30,12,30,1,False,"Annual equiv; $59 WP 2 (2 sites), $96 WP 5",59,59

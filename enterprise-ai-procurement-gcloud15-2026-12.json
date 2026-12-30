@@ -1,0 +1,83 @@
+{
+  "dataset": "enterprise-ai-procurement-palantir-gcloud15",
+  "version": "2026-12",
+  "updated_at": "2026-12-29",
+  "license": "CC-BY-4.0",
+  "source_url": "https://www.toolbistro.com/radar/palantir-pricing",
+  "currency": "GBP",
+  "notes": "Official UK Government G-Cloud 15 published Palantir Foundry/AIP rate card SKUs (excl. VAT).",
+  "rows": [
+    {
+      "sku_code": "TRIAL",
+      "item": "Trial software licence",
+      "billing_basis": "Nominal, scope at Palantir's discretion",
+      "list_price_gbp": "1.00"
+    },
+    {
+      "sku_code": "DISC-1 to DISC-3",
+      "item": "Discovery package (small / medium / large)",
+      "billing_basis": "Per package, up to 3 months",
+      "list_price_gbp": "50,000 / 125,000 / 250,000"
+    },
+    {
+      "sku_code": "PILOT-1 to PILOT-4",
+      "item": "Pilot term licence (tiers 1 to 4)",
+      "billing_basis": "Per term",
+      "list_price_gbp": "50,000 / 100,000 / 250,000 / 500,000"
+    },
+    {
+      "sku_code": "PT-PLAT",
+      "item": "Palantir Platform licence",
+      "billing_basis": "Per year",
+      "list_price_gbp": "3,428,840"
+    },
+    {
+      "sku_code": "PT-CAP-S/M/L",
+      "item": "Capability licence (small / medium / large)",
+      "billing_basis": "Per year",
+      "list_price_gbp": "1,863,500 / 3,727,000 / 5,590,500"
+    },
+    {
+      "sku_code": "PT-SUS-S/M/L",
+      "item": "Sustain licence (small / medium / large)",
+      "billing_basis": "Per year",
+      "list_price_gbp": "1,304,450 / 2,608,900 / 3,913,350"
+    },
+    {
+      "sku_code": "IMPL-REP",
+      "item": "Implementation and engineering services",
+      "billing_basis": "Per person per quarter",
+      "list_price_gbp": "175,000"
+    },
+    {
+      "sku_code": "CSS-1 to CSS-3",
+      "item": "Use case maintenance (small / medium / large)",
+      "billing_basis": "Per quarter",
+      "list_price_gbp": "22,362 / 44,724 / 67,086"
+    },
+    {
+      "sku_code": "CSS-8",
+      "item": "Solution design consultancy",
+      "billing_basis": "Per two-week sprint",
+      "list_price_gbp": "40,000"
+    },
+    {
+      "sku_code": "CSS-9",
+      "item": "Customer success manager",
+      "billing_basis": "Per quarter",
+      "list_price_gbp": "60,000"
+    },
+    {
+      "sku_code": "PF-CORE-YEAR",
+      "item": "Core-based platform licence",
+      "billing_basis": "Per server core per year, 6-month minimum",
+      "list_price_gbp": "66,000"
+    },
+    {
+      "sku_code": "PF-SM",
+      "item": "Support for core-based licences",
+      "billing_basis": "Per server core per year",
+      "list_price_gbp": "21,500"
+    }
+  ]
+}
